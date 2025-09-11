@@ -9,6 +9,10 @@ abstract class GameCharacter {
         this.level = level;
     }
 
+    //test line
+    
+    
+    
     public abstract void attack();
 }
 
